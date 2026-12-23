@@ -24,11 +24,16 @@ Reproducible Python pipeline exploring transcriptomic and immune gene-expression
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install pandas numpy matplotlib
-python src/01_download_and_clean.py
-python src/02_qc_and_normalize.py
-python src/03_differential_expression.py
-python src/04_visualize.py
-python src/05_annotate_probes.py
-python src/06_attach_geo_metadata.py
-python src/07_compare_ileum_seg.py
+pip install -r requirements.txt
+
+# Run the CLI wrapper directly
+python tiger-cli-wrapper.py --help
+python tiger-cli-wrapper.py status
+python tiger-cli-wrapper.py list
+python tiger-cli-wrapper.py run
+python tiger-cli-wrapper.py run --from 5 --to 7
+python tiger-cli-wrapper.py step 7 --segment CD45
+
+# Optional: if editable install works in your Python environment, you can run `tiger` directly
+# pip install --no-build-isolation --no-deps -e .
+# tiger --help
