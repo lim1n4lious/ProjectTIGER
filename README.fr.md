@@ -30,7 +30,7 @@ python tiger-cli-wrapper.py status
 python tiger-cli-wrapper.py list
 python tiger-cli-wrapper.py run
 python tiger-cli-wrapper.py run --from 5 --to 7
-python tiger-cli-wrapper.py step 7 --segment CD45
+python tiger-cli-wrapper.py step 7 --seg CD45
 
 # Optionnel : si l'installation modifiable fonctionne dans votre environnement Python, vous pouvez utiliser `tiger` directement
 # pip install --no-build-isolation --no-deps -e .
